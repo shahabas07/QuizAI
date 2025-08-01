@@ -1,12 +1,13 @@
 {
   "expo": {
-    "name": "quizai2",
-    "slug": "quizai2",
+    "name": "QuizAI",
+    "slug": "quizai",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+    "scheme": "quizai",
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
